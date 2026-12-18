@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Local environment & logs
+.env
+.env.*
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Sensitive registration PDF (contains National IDs, DOBs, TINs, signatures)
+ConsoCompany FINAL.pdf
